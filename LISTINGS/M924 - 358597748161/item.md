@@ -21,8 +21,8 @@ _Ward Beck Systems M924 Power Supply_
 
 Ward Beck Systems M924 Power Supply. In this uint are two high end linear supplies with phantom power to +48VDC. Ward Beck M924 Power Supply. In this uint are two high end linear supplies with phantom power to +48VDC. Probably separated from a highend Broadcast Console. Perhaps one would like to separate these power supplies from this chassis for useelsewhere. Top cover included.
 
-![M924 - Power Supply - 358597748161 - 01.jpg](<M924 - Power Supply - 358597748161 - 01.jpg>)
-![M924 - Power Supply - 358597748161 - 02.jpg](<M924 - Power Supply - 358597748161 - 02.jpg>)
-![M924 - Power Supply - 358597748161 - 03.jpg](<M924 - Power Supply - 358597748161 - 03.jpg>)
-![M924 - Power Supply - 358597748161 - 04.jpg](<M924 - Power Supply - 358597748161 - 04.jpg>)
-![M924 - Power Supply - 358597748161 - 05.jpg](<M924 - Power Supply - 358597748161 - 05.jpg>)
+![M924 - Power Supply - 358597748161 - 01.jpg](<358597748161 - 01.jpg>)
+![M924 - Power Supply - 358597748161 - 02.jpg](<358597748161 - 02.jpg>)
+![M924 - Power Supply - 358597748161 - 03.jpg](<358597748161 - 03.jpg>)
+![M924 - Power Supply - 358597748161 - 04.jpg](<358597748161 - 04.jpg>)
+![M924 - Power Supply - 358597748161 - 05.jpg](<358597748161 - 05.jpg>)
